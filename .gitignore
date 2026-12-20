@@ -1,0 +1,14 @@
+# Секреты
+.env
+
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Результаты запуска
+logs/
+reports/
+analysis.log
